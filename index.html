@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>موقع عقارات</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="../frontend/css/css.css">
+<link rel="stylesheet" href="../frontend/css/aos.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="nav-container">
+
+<div class="logo">
+عقاراتي
+</div>
+
+<ul class="nav-menu">
+
+<li class="nav-item">
+<a href="#hero">الرئيسية</a>
+</li>
+
+<li class="nav-item mega">
+
+<a href="../frontend/student/housing.html">
+العقارات
+<i class="fa fa-angle-down"></i>
+</a>
+
+<div class="mega-menu">
+
+<div class="mega-column">
+
+<h4>عقارات سكنية</h4>
+
+<a href="#">منازل</a>
+<a href="#">فيلات</a>
+<a href="#">تاون هاوس</a>
+
+</div>
+
+<div class="mega-column">
+
+<h4>عقارات تجارية</h4>
+
+<a href="#">مكاتب</a>
+<a href="#">محلات</a>
+
+</div>
+
+<div class="mega-column">
+
+<h4>عقارات سياحية</h4>
+
+<a href="#">منتجعات</a>
+<a href="#">فنادق</a>
+
+</div>
+
+</div>
+
+</li>
+
+<li class="nav-item">
+<a href="#about">من نحن</a>
+</li>
+
+<li class="nav-item">
+<a href="#steps">الية عملنا</a>
+</li>
+
+<li class="nav-item">
+<a href="#contact">تواصل معنا</a>
+</li>
+
+</ul>
+
+<div class="nav-icons">
+
+<i class="fa fa-search"></i>
+
+<input type="search"
+id="search"
+placeholder="search.." >
+
+<label id="login-label">
+login
+</label>
+
+<a href="../frontend/shared/register.html"
+class="user-btn">
+<i class="fa fa-user"></i>
+</a>
+
+
+<div class="menu-toggle">
+<i class="fa fa-bars"></i>
+</div>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<swiper-container id="hero"
+loop="true"
+speed="1000"
+autoplay-delay="4000"
+pagination="true"
+navigation="true" data-aos="fade-up" data-aos-duration="1000">
+
+<!-- Slide 1 -->
+
+<swiper-slide>
+
+<img src="../frontend/assets/images/prop1.jpg"
+class="bg-img" >
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+أفخم المواقع للعقارات
+</h1>
+
+<p>
+نقدم لك تجربة بحث غنية
+</p>
+
+<a href="#about" class="hero-btn">
+تعرف علينا
+</a>
+
+</div>
+
+</swiper-slide>
+
+<!-- Slide 2 -->
+
+<swiper-slide>
+
+<img src="../frontend/assets/images/prop2.jpg"
+class="bg-img">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+عقاراتي معك بكل زمان
+</h1>
+
+<p>
+العقارات يلي ببالك عنا
+</p>
+
+<a href="../frontend/student/housing.html" class="hero-btn">
+قم بزيارة العقارات
+</a>
+
+</div>
+
+</swiper-slide>
+
+</swiper-container>
+
+<!-- SCRIPTS -->
+
+<!-- من نحن  -->
+
+<!-- ================= ABOUT US SECTION ================= -->
+
+<section class="about-section" id="about">
+
+<div class="about-container">
+
+<!-- IMAGE SIDE -->
+
+<div class="about-image">
+
+<img src="../frontend/assets/images/prop1.jpg" alt="about us" data-aos="fade-up" data-aos-duration="1000">
+
+</div>
+
+<!-- TEXT SIDE -->
+
+<div class="about-content" data-aos="fade-up" data-aos-duration="1000">
+
+<h2 class="about-title">
+
+من نحن
+
+</h2>
+
+<p class="about-sub">
+
+نبذة مختصرة عنا
+
+</p>
+
+<p class="about-text">
+
+نحن منصة عقارية متخصصة في تقديم أفضل الخيارات العقارية 
+لعملائنا، حيث نهدف إلى تسهيل عملية البحث عن العقار 
+المناسب سواء للسكن أو الاستثمار. نسعى لتوفير تجربة 
+بحث ذكية ومتكاملة من خلال عرض العقارات بتفاصيل دقيقة 
+وصور احترافية تساعدك على اتخاذ القرار الصحيح.
+
+</p>
+
+<p class="about-text">
+
+نمتلك فريقاً من الخبراء في المجال العقاري يعملون 
+باستمرار على تطوير خدماتنا لتلبية احتياجات السوق 
+المتغيرة، ونؤمن بأن الشفافية والمصداقية هما أساس 
+نجاح أي علاقة مع عملائنا.
+
+</p>
+
+<a href="#" class="about-btn">
+
+تعرف على خدماتنا
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- اليه عملنا -->
+ <!-- ================= HOW IT WORKS ================= -->
+
+<section class="steps-section" id="steps" data-aos="fade-up" data-aos-duration="1000">
+
+<div class="steps-container">
+
+<h2 class="steps-title">
+
+آلية عملنا
+
+</h2>
+
+<p class="steps-subtitle">
+
+نرافقك خطوة بخطوة للحصول على أفضل تجربة عقارية
+
+</p>
+
+<div class="steps-wrapper">
+
+<!-- STEP 1 -->
+
+<div class="step-box">
+
+<div class="step-icon">
+<i class="fa fa-search"></i>
+</div>
+
+<div class="step-content">
+
+<h3>
+
+بحث المستخدم أو إضافة عقار
+
+</h3>
+
+<p>
+
+يقوم المستخدم بالبحث عن العقار المناسب، 
+أو يقوم المستثمر بإضافة عقاره بسهولة 
+ضمن منصتنا.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- STEP 2 -->
+
+<div class="step-box" >
+
+<div class="step-icon">
+<i class="fa fa-filter"></i>
+</div>
+
+<div class="step-content">
+
+<h3>
+
+فلترة وتدقيق العقارات
+
+</h3>
+
+<p>
+
+نقوم بفلترة البيانات والتأكد من دقة 
+المعلومات لضمان عرض عقارات موثوقة 
+وعالية الجودة.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- STEP 3 -->
+
+<div class="step-box">
+
+<div class="step-icon">
+<i class="fa fa-smile"></i>
+</div>
+
+<div class="step-content">
+
+<h3>
+
+رضاك عن الخدمة
+
+</h3>
+
+<p>
+
+نسعى لتقديم تجربة مستخدم سهلة 
+ومريحة تضمن رضاك الكامل 
+عن خدماتنا.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- STEP 4 -->
+
+<div class="step-box">
+
+<div class="step-icon">
+<i class="fa fa-star"></i>
+</div>
+
+<div class="step-content">
+
+<h3>
+
+الحصول على أفضل النتائج
+
+</h3>
+
+<p>
+
+نساعدك في الوصول إلى أفضل 
+الخيارات العقارية التي تناسب 
+احتياجاتك وميزانيتك.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- عقارات -->
+
+<!-- ================= PROPERTIES SECTION ================= -->
+
+<section class="properties-section" data-aos="fade-up" data-aos-duration="1000">
+
+<div class="properties-container" data-aos="fade-" data-aos-duration="1000">
+
+<h2 class="properties-title">
+
+أحدث العقارات
+
+</h2>
+
+<p class="properties-subtitle">
+
+تصفح أحدث العقارات المتاحة لدينا
+
+</p>
+
+<div class="properties-grid">
+
+<!-- CARD 1 -->
+
+<div class="property-card">
+
+<div class="property-image">
+
+<img src="../frontend/assets/images/prop4.jpg">
+
+<span class="property-type">
+
+شقة سكنية
+
+</span>
+
+</div>
+
+<div class="property-content">
+
+<h3 class="property-price">
+
+$120,000
+
+</h3>
+
+<div class="property-details">
+
+<span>
+<i class="fa fa-bed"></i>
+3 غرف
+</span>
+
+<span>
+<i class="fa fa-users"></i>
+عائلات
+</span>
+
+</div>
+
+<a href="../frontend/student/details.html"
+class="property-btn">
+
+عرض التفاصيل
+
+</a>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="property-card">
+
+<div class="property-image">
+
+<img src="../frontend/assets/images/slide1.jpg">
+
+<span class="property-type">
+
+فيلا
+
+</span>
+
+</div>
+
+<div class="property-content">
+
+<h3 class="property-price">
+
+$350,000
+
+</h3>
+
+<div class="property-details">
+
+<span>
+<i class="fa fa-bed"></i>
+5 غرف
+</span>
+
+<span>
+<i class="fa fa-users"></i>
+عائلات
+</span>
+
+</div>
+
+<a href="../frontend/student/details.html"
+class="property-btn">
+
+عرض التفاصيل
+
+</a>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="property-card">
+
+<div class="property-image">
+
+<img src="../frontend/assets/images/prop2.jpg">
+
+<span class="property-type">
+
+استوديو
+
+</span>
+
+</div>
+
+<div class="property-content">
+
+<h3 class="property-price">
+
+$60,000
+
+</h3>
+
+<div class="property-details">
+
+<span>
+<i class="fa fa-bed"></i>
+1 غرفة
+</span>
+
+<span>
+<i class="fa fa-users"></i>
+طلاب
+</span>
+
+</div>
+
+<a href="../frontend/student/details.html"
+class="property-btn">
+
+عرض التفاصيل
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- زر عرض المزيد -->
+
+<div class="view-more">
+
+<a href="properties.html"
+class="view-more-btn">
+
+عرض المزيد من العقارات
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+<!-- تواصل معنا -->
+ <!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section" id="contact">
+
+<div class="contact-container">
+
+<h2 class="contact-title">
+
+تواصل معنا
+
+</h2>
+
+<p class="contact-subtitle">
+
+نحن هنا للإجابة على جميع استفساراتك
+
+</p>
+
+<div class="contact-wrapper">
+
+<!-- CONTACT CARDS -->
+
+<div class="contact-cards">
+
+<div class="contact-card">
+
+<i class="fa fa-phone"></i>
+
+<h3>
+
+اتصل بنا
+
+</h3>
+
+<p>
+
++963 999 999 999
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<i class="fa fa-envelope"></i>
+
+<h3>
+
+البريد الإلكتروني
+
+</h3>
+
+<p>
+
+sara@realestate.com
+
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<i class="fa fa-location-dot"></i>
+
+<h3>
+
+موقعنا
+
+</h3>
+
+<p>
+
+دمشق - سوريا
+
+</p>
+
+</div>
+
+</div>
+
+<!-- CONTACT FORM -->
+
+<div class="contact-form-box">
+
+<h3>
+
+أرسل رسالة
+
+</h3>
+
+<form>
+
+<input type="text"
+placeholder="الاسم الكامل"
+required>
+
+<input type="email"
+placeholder="البريد الإلكتروني"
+required>
+
+<textarea
+placeholder="اكتب رسالتك هنا..."
+required></textarea>
+
+<button type="submit">
+
+إرسال الرسالة
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- footer -->
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+</div>
+
+<div class="footer-content">
+
+<div class="footer-container">
+
+<!-- ABOUT -->
+
+<div class="footer-box">
+
+<h3>
+
+عقاراتي
+
+</h3>
+
+<p>
+
+نحن منصة عقارية متخصصة في تقديم 
+أفضل الحلول العقارية لعملائنا 
+باحترافية وثقة عالية.
+
+</p>
+
+</div>
+
+<!-- LINKS -->
+
+<div class="footer-box">
+
+<h3>
+
+روابط سريعة
+
+</h3>
+
+<ul>
+
+<li>
+<a href="#">الرئيسية</a>
+</li>
+
+<li>
+<a href="#">من نحن</a>
+</li>
+
+<li>
+<a href="#">العقارات</a>
+</li>
+
+<li>
+<a href="#">تواصل معنا</a>
+</li>
+
+</ul>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="footer-box">
+
+<h3>
+
+معلومات التواصل
+
+</h3>
+
+<p>
+<i class="fa fa-phone"></i>
++963 999 999 999
+</p>
+
+<p>
+<i class="fa fa-envelope"></i>
+info@realestate.com
+</p>
+
+<p>
+<i class="fa fa-location-dot"></i>
+دمشق - سوريا
+</p>
+
+</div>
+
+<!-- SOCIAL -->
+
+<div class="footer-box">
+
+<h3>
+
+تابعنا
+
+</h3>
+
+<div class="social-icons">
+
+<a href="#">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-linkedin-in"></i>
+</a>
+
+<a href="#">
+<i class="fab fa-twitter"></i>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- COPYRIGHT -->
+
+<div class="footer-bottom">
+
+<p>
+
+© 2025 جميع الحقوق محفوظة | موقع عقاراتي
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+<script src="../frontend/js/aos.js">
+</script>
+
+<script>
+      AOS.init();
+    </script>
+
+<script>
+
+const menuToggle =
+document.querySelector('.menu-toggle');
+
+const navMenu =
+document.querySelector('.nav-menu');
+
+menuToggle.addEventListener('click',()=>{
+
+navMenu.classList.toggle('active');
+
+});
+
+/* MEGA MENU MOBILE */
+
+const megaLink =
+document.querySelector('.nav-item.mega > a');
+
+const megaMenu =
+document.querySelector('.mega-menu');
+
+megaLink.addEventListener('click',(e)=>{
+
+if(window.innerWidth <= 900){
+
+e.preventDefault();
+
+megaMenu.classList.toggle('active-mobile');
+
+}
+
+});
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+
+</body>
+
+</html>
+

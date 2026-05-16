@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لوحة تحكم صاحب العقار</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+<style>
+
+/* ================= RESET ================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* ================= NAV ================= */
+
+.navbar{
+background:#aabdf1;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar h2{
+font-size:20px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+padding:50px 5%;
+background:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+color:#666;
+margin-top:10px;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:30px 5%;
+}
+
+.stat-box{
+background:white;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+.stat-box h3{
+color:#c19a6b;
+font-size:28px;
+}
+
+/* ================= FORM ================= */
+
+.form-section{
+padding:30px 5%;
+}
+
+.form-box{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.form-box h2{
+margin-bottom:15px;
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select{
+width:100%;
+margin-bottom:10px;
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.form-box button{
+background:#c19a6b;
+color:white;
+border:none;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+width:100%;
+}
+
+/* ================= LIST ================= */
+
+.list-section{
+padding:30px 5%;
+}
+
+.property-item{
+background:white;
+padding:15px;
+border-radius:15px;
+margin-bottom:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+.actions button{
+border:none;
+padding:8px 10px;
+border-radius:8px;
+cursor:pointer;
+margin-left:5px;
+}
+
+.edit{
+background:#4caf50;
+color:white;
+}
+
+.delete{
+background:#f44336;
+color:white;
+}
+
+/* ================= NOTIFICATIONS ================= */
+
+.notify{
+padding:30px 5%;
+}
+
+.notify-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.notify-item{
+padding:10px;
+border-bottom:1px solid #eee;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.property-item{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<div class="navbar">
+
+<h2>لوحة تحكم صاحب العقار</h2>
+
+<a href="../shared/register.html"><i class="fa fa-user"></i></a>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>إدارة عقاراتك بسهولة</h1>
+<p>أضف - عدل - احذف - واستقبل الطلبات</p>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat-box">
+<h3>12</h3>
+<p>عدد العقارات</p>
+</div>
+
+<div class="stat-box">
+<h3>5</h3>
+<p>طلبات جديدة</p>
+</div>
+
+<div class="stat-box">
+<h3>98%</h3>
+<p>نسبة الرضا</p>
+</div>
+
+</section>
+
+<!-- ADD PROPERTY -->
+
+<section class="form-section">
+
+<div class="form-box">
+
+<h2>إضافة عقار جديد</h2>
+
+<input type="text" placeholder="اسم العقار">
+
+<input type="number" placeholder="السعر">
+
+<select>
+<option>نوع العقار</option>
+<option>شقة</option>
+<option>فيلا</option>
+<option>استوديو</option>
+</select>
+
+<textarea placeholder="تفاصيل العقار"></textarea>
+
+<button>إضافة العقار</button>
+
+</div>
+
+</section>
+
+<!-- LIST -->
+
+<section class="list-section">
+
+<h2>عقاراتي</h2>
+
+<br>
+
+<div class="property-item">
+
+<div>
+<strong>شقة في المزة</strong>
+<p>$120,000</p>
+</div>
+
+<div class="actions">
+
+<button class="edit">تعديل</button>
+<button class="delete">حذف</button>
+
+</div>
+
+</div>
+
+<div class="property-item">
+
+<div>
+<strong>فيلا فاخرة</strong>
+<p>$300,000</p>
+</div>
+
+<div class="actions">
+
+<button class="edit">تعديل</button>
+<button class="delete">حذف</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- NOTIFICATIONS -->
+
+<section class="notify">
+
+<h2>الإشعارات</h2>
+
+<br>
+
+<div class="notify-box">
+
+<div class="notify-item">
+📩 طلب جديد على شقة المزة
+</div>
+
+<div class="notify-item">
+📩 عميل مهتم بفيلا
+</div>
+
+</div>
+
+</section>
+
+</body>
+
+</html>

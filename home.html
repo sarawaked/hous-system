@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لوحة الطالب</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+<style>
+
+/* ================= RESET ================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* ================= NAV ================= */
+
+.navbar{
+background:#aabdf1;
+padding:15px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar h2{
+font-size:20px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+padding:40px 5%;
+background:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+.hero p{
+color:#666;
+margin-top:10px;
+}
+
+/* ================= QUICK SEARCH ================= */
+
+.search-box{
+padding:20px 5%;
+}
+
+.search-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.search-container input,
+.search-container select{
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.search-btn{
+background:#c19a6b;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* ================= CARDS ================= */
+
+.grid{
+padding:30px 5%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-body{
+padding:15px;
+text-align:right;
+}
+
+.price{
+color:#c19a6b;
+font-size:18px;
+margin-bottom:8px;
+}
+
+.actions{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
+
+.btn{
+padding:8px 10px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.save{
+background:#ff9800;
+color:white;
+}
+
+.request{
+background:#4caf50;
+color:white;
+}
+
+/* ================= REQUEST FORM ================= */
+
+.request-section{
+padding:30px 5%;
+}
+
+.request-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.request-box input,
+.request-box textarea{
+width:100%;
+margin-bottom:10px;
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.request-box button{
+width:100%;
+padding:12px;
+background:#c19a6b;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* ================= NOTIFICATIONS ================= */
+
+.notify{
+padding:30px 5%;
+}
+
+.notify-box{
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.notify-item{
+padding:10px;
+border-bottom:1px solid #eee;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:22px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<div class="navbar">
+
+<h2>لوحة الطالب</h2>
+
+<i class="fa fa-user"></i>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>ابحث عن سكنك بسهولة 🎓</h1>
+<p>أفضل العقارات للطلاب في مكان واحد</p>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="search-box">
+
+<div class="search-container">
+
+<input type="text" placeholder="ابحث عن مدينة أو جامعة">
+
+<select>
+<option>نوع السكن</option>
+<option>طلاب</option>
+<option>مشترك</option>
+<option>خاص</option>
+</select>
+
+<input type="number" placeholder="السعر الأقصى">
+
+<button class="search-btn">
+
+بحث
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PROPERTIES -->
+
+<section class="grid">
+
+<!-- CARD -->
+
+<div class="card">
+
+<img src="../hero-group/img/prop1.jpg">
+
+<div class="card-body">
+
+<div class="price">$80,000</div>
+
+<p>شقة قريبة من جامعة دمشق</p>
+
+<div class="actions">
+
+<button class="btn save">حفظ</button>
+<button class="btn request">طلب</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="../hero-group/img/prop2.jpg">
+
+<div class="card-body">
+
+<div class="price">$60,000</div>
+
+<p>سكن طلابي مشترك - حلب</p>
+
+<div class="actions">
+
+<button class="btn save">حفظ</button>
+<button class="btn request">طلب</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="../hero-group/img/prop3.jpg">
+
+<div class="card-body">
+
+<div class="price">$95,000</div>
+
+<p>استوديو قريب من الجامعة</p>
+
+<div class="actions">
+
+<button class="btn save">حفظ</button>
+<button class="btn request">طلب</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- REQUEST FORM -->
+
+<section class="request-section">
+
+<div class="request-box">
+
+<h3>طلب سكن جديد</h3>
+
+<input type="text" placeholder="اسمك">
+
+<input type="text" placeholder="الجامعة">
+
+<textarea placeholder="اكتب طلبك بالتفصيل"></textarea>
+
+<button>إرسال الطلب</button>
+
+</div>
+
+</section>
+
+<!-- NOTIFICATIONS -->
+
+<section class="notify">
+
+<h3>الإشعارات</h3>
+
+<br>
+
+<div class="notify-box">
+
+<div class="notify-item">
+📩 تم الرد على طلبك من صاحب العقار
+</div>
+
+<div class="notify-item">
+🏠 عقار جديد مناسب لك في منطقتك
+</div>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
